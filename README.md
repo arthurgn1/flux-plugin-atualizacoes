@@ -1,6 +1,6 @@
 # Flux, versão plugin
 
-Memória compartilhada, Photoshop, Illustrator, After Effects, Blender, Figma e Google Flow para os seus agentes de IA, com painel próprio no navegador. Funciona no Claude Code, Codex, T3 Code, Antigravity e no chat do Claude Desktop.
+Memória compartilhada, Photoshop, Illustrator, After Effects, Blender, Figma e Google Flow para os seus agentes de IA, com painel próprio. Funciona no Claude Code, Codex, T3 Code, Antigravity e no chat do Claude Desktop.
 
 ## Instalar
 
@@ -22,7 +22,7 @@ irm https://raw.githubusercontent.com/arthurgn1/flux-plugin-atualizacoes/main/in
 
 | Para | Como |
 |---|---|
-| Abrir o painel | Peça ao agente: "abra o painel do Flux" |
+| Abrir o painel | Peça ao agente: "abra o painel do Flux". No T3 Code e na aba Code do Claude Desktop, ele abre ao lado da conversa. Onde não há navegador interno, o agente mostra o endereço para clicar |
 | Ligar outro agente depois | Painel, Conexões, Conectar |
 | Atualizar | Automático. O Flux baixa a versão nova e troca quando ninguém está usando. Se ela não abrir, a de antes volta sozinha |
 | Tirar | O mesmo comando do `npx`, com `uninstall` no lugar de `install`. As memórias e os ajustes ficam guardados |
